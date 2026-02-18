@@ -1,0 +1,235 @@
+/* Custom styles for eBook Library */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #232526 0%, #414345 100%);
+    min-height: 100vh;
+}
+
+/* Navigation enhancements */
+.navbar {
+    box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+    border-radius: 0 0 1rem 1rem;
+    background: linear-gradient(90deg, #232526 0%, #414345 100%);
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: #00c6ff !important;
+}
+
+/* Card enhancements */
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    border: none;
+    background: rgba(34, 34, 34, 0.97);
+}
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 12px 32px rgba(0,123,255,0.18);
+}
+
+/* Book grid styling */
+.book-card {
+    min-height: 300px;
+}
+
+/* PDF icon styling */
+.fa-file-pdf {
+    color: #dc3545 !important;
+}
+
+/* Badge styling for roles */
+.badge {
+    font-size: 0.75em;
+}
+
+/* Alert styling */
+.alert {
+    border-left: 4px solid;
+    border-radius: 0.375rem;
+}
+
+.alert-info {
+    border-left-color: var(--bs-info);
+}
+
+.alert-success {
+    border-left-color: var(--bs-success);
+}
+
+.alert-warning {
+    border-left-color: var(--bs-warning);
+}
+
+.alert-danger {
+    border-left-color: var(--bs-danger);
+}
+
+/* Form enhancements */
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+/* Button enhancements */
+.btn, .btn-lg, .btn-outline-primary {
+    border-radius: 2rem;
+    font-size: 1.1rem;
+    padding: 0.7rem 2rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+    transition: all 0.2s;
+}
+.btn-primary, .btn-outline-primary {
+    background: linear-gradient(90deg, #007bff 0%, #00c6ff 100%);
+    border: none;
+    color: #fff;
+}
+.btn-primary:hover, .btn-outline-primary:hover {
+    background: linear-gradient(90deg, #00c6ff 0%, #007bff 100%);
+    color: #fff;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 4px 16px rgba(0,123,255,0.18);
+}
+
+/* Table styling */
+.table-hover tbody tr:hover {
+    background-color: var(--bs-light);
+}
+
+/* Stats cards */
+.stats-card {
+    background: linear-gradient(135deg, #007bff 0%, #00c6ff 100%);
+    color: #fff;
+    border: none;
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,123,255,0.12);
+    position: relative;
+    overflow: hidden;
+}
+@keyframes counter {
+    0% { opacity: 0; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1); }
+}
+.stats-card h3 {
+    animation: counter 0.8s cubic-bezier(.68,-0.55,.27,1.55) forwards;
+}
+
+/* Features section */
+.features-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: #00c6ff;
+    transition: color 0.2s;
+}
+.features-icon:hover {
+    color: #007bff;
+}
+
+/* Search and filter section */
+.search-section {
+    background-color: var(--bs-light);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* View mode buttons */
+.btn-group .btn.active {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: white;
+}
+
+/* List group items */
+.list-group-item {
+    transition: background-color 0.15s ease-in-out;
+}
+
+.list-group-item:hover {
+    background-color: var(--bs-light);
+}
+
+/* Footer styling */
+footer {
+    margin-top: auto;
+    border-radius: 1rem 1rem 0 0;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.12);
+    background: linear-gradient(90deg, #232526 0%, #414345 100%);
+    color: #00c6ff;
+    font-size: 1.1rem;
+}
+
+/* File input styling */
+.form-control[type="file"] {
+    padding: 0.375rem 0.75rem;
+}
+
+/* Custom spacing */
+.py-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .lead {
+        font-size: 1rem;
+    }
+    
+    .btn-lg {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+}
+
+/* Dark theme adjustments */
+[data-bs-theme="dark"] .card:hover {
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+[data-bs-theme="dark"] .table-hover tbody tr:hover {
+    background-color: var(--bs-dark);
+}
+
+[data-bs-theme="dark"] .search-section {
+    background-color: var(--bs-dark);
+}
+
+[data-bs-theme="dark"] .list-group-item:hover {
+    background-color: var(--bs-dark);
+}
+
+/* Icon styling */
+.fas, .far {
+    vertical-align: middle;
+}
+
+/* Loading states */
+.btn.loading {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #232526;
+}
+::-webkit-scrollbar-thumb {
+    background: #007bff;
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #00c6ff;
+}
